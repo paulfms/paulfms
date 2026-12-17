@@ -4,7 +4,7 @@
 
 ## About
 
-I’m a software engineer from São Bernardo do Campo, Brazil. Working in IT support taught me to start with a question. “What were you trying to do?” I still ask it today, whether I’m designing a web feature or figuring out why a request failed.
+I’m a software engineer from São Paulo, Brazil. Working in IT support taught me to start with a question. “What were you trying to do?” I still ask it today, whether I’m designing a web feature or figuring out why a request failed.
 
 ![Java](https://img.shields.io/badge/Java-B04419?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-356B20?logo=springboot&logoColor=white)
